@@ -1,0 +1,37 @@
+/*Styling the complete webpage*/
+body{
+	font-family:Arial;
+	background-color:lightgray;
+	margin:30px;
+}
+/*Styling the heading*/
+h1{
+	color:blue;
+	text-align:center;
+}
+
+/*Styling Paragraph*/
+p{
+	color:red;
+	font-size:20px;
+}
+
+/* Styling sub-heading */ 
+h2{     
+	color: green;
+}
+
+/* Styling list items */ 
+li{     
+	font-size: 18px;     
+	margin: 8px;
+}
+
+/* Styling button */ 
+button{     
+	background-color: blue;     
+	color: white;     
+	padding: 10px 20px;     
+	border: none;     
+	font-size: 16px; 
+}   

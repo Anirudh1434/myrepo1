@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<students>
+
+    <student>
+        <studentID>101</studentID>
+        <studentName>Rahul</studentName>
+        <marks>
+            <subject1>85</subject1>
+            <subject2>90</subject2>
+            <subject3>88</subject3>
+        </marks>
+    </student>
+
+    <student>
+        <studentID>102</studentID>
+        <studentName>Priya</studentName>
+        <marks>
+            <subject1>78</subject1>
+            <subject2>82</subject2>
+            <subject3>80</subject3>
+        </marks>
+    </student>
+
+    <student>
+        <studentID>103</studentID>
+        <studentName>Amit</studentName>
+        <marks>
+            <subject1>92</subject1>
+            <subject2>95</subject2>
+            <subject3>91</subject3>
+        </marks>
+    </student>
+
+    <student>
+        <studentID>104</studentID>
+        <studentName>Sneha</studentName>
+        <marks>
+            <subject1>70</subject1>
+            <subject2>75</subject2>
+            <subject3>72</subject3>
+        </marks>
+    </student>
+
+    <student>
+        <studentID>105</studentID>
+        <studentName>Kiran</studentName>
+        <marks>
+            <subject1>60</subject1>
+            <subject2>65</subject2>
+            <subject3>68</subject3>
+        </marks>
+    </student>
+
+    <student>
+        <studentID>106</studentID>
+        <studentName>Anjali</studentName>
+        <marks>
+            <subject1>88</subject1>
+            <subject2>84</subject2>
+            <subject3>90</subject3>
+        </marks>
+    </student>
+
+    <student>
+        <studentID>107</studentID>
+        <studentName>Ravi</studentName>
+        <marks>
+            <subject1>55</subject1>
+            <subject2>58</subject2>
+            <subject3>60</subject3>
+        </marks>
+    </student>
+
+    <student>
+        <studentID>108</studentID>
+        <studentName>Divya</studentName>
+        <marks>
+            <subject1>95</subject1>
+            <subject2>94</subject2>
+            <subject3>96</subject3>
+        </marks>
+    </student>
+
+    <student>
+        <studentID>109</studentID>
+        <studentName>Arjun</studentName>
+        <marks>
+            <subject1>73</subject1>
+            <subject2>70</subject2>
+            <subject3>75</subject3>
+        </marks>
+    </student>
+
+    <student>
+        <studentID>110</studentID>
+        <studentName>Meena</studentName>
+        <marks>
+            <subject1>81</subject1>
+            <subject2>85</subject2>
+            <subject3>83</subject3>
+        </marks>
+    </student>
+
+</students>

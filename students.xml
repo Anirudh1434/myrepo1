@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<students>
+
+    <student>
+        <id>101</id>
+        <name>Anirudh</name>
+        <subject1>85</subject1>
+        <subject2>90</subject2>
+        <subject3>88</subject3>
+    </student>
+
+    <student>
+        <id>102</id>
+        <name>Rahul</name>
+        <subject1>72</subject1>
+        <subject2>68</subject2>
+        <subject3>75</subject3>
+    </student>
+
+    <student>
+        <id>103</id>
+        <name>Priya</name>
+        <subject1>95</subject1>
+        <subject2>91</subject2>
+        <subject3>97</subject3>
+    </student>
+
+    <student>
+        <id>104</id>
+        <name>Sneha</name>
+        <subject1>60</subject1>
+        <subject2>58</subject2>
+        <subject3>65</subject3>
+    </student>
+
+    <student>
+        <id>105</id>
+        <name>Kiran</name>
+        <subject1>45</subject1>
+        <subject2>55</subject2>
+        <subject3>50</subject3>
+    </student>
+
+    <student>
+        <id>106</id>
+        <name>Ravi</name>
+        <subject1>82</subject1>
+        <subject2>79</subject2>
+        <subject3>85</subject3>
+    </student>
+
+    <student>
+        <id>107</id>
+        <name>Meghana</name>
+        <subject1>91</subject1>
+        <subject2>94</subject2>
+        <subject3>89</subject3>
+    </student>
+
+    <student>
+        <id>108</id>
+        <name>Vamsi</name>
+        <subject1>67</subject1>
+        <subject2>70</subject2>
+        <subject3>72</subject3>
+    </student>
+
+    <student>
+        <id>109</id>
+        <name>Divya</name>
+        <subject1>55</subject1>
+        <subject2>60</subject2>
+        <subject3>58</subject3>
+    </student>
+
+    <student>
+        <id>110</id>
+        <name>Arjun</name>
+        <subject1>98</subject1>
+        <subject2>96</subject2>
+        <subject3>99</subject3>
+    </student>
+
+</students>
